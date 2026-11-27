@@ -138,6 +138,7 @@ function mergeContentConfig(value: unknown): ContentConfig {
       vrchatGroup: typeof urls.vrchatGroup === 'string' ? urls.vrchatGroup : siteConfig.urls.vrchatGroup,
       website: typeof urls.website === 'string' ? urls.website : siteConfig.urls.website,
       github: typeof urls.github === 'string' ? urls.github : siteConfig.urls.github,
+      worlds: typeof urls.worlds === 'string' ? urls.worlds : siteConfig.urls.worlds,
       gallery: typeof urls.gallery === 'string' ? urls.gallery : siteConfig.urls.gallery,
     },
     videos: normalizeVideos(value.videos)
@@ -376,7 +377,7 @@ function App() {
     links.find((link) => link.key === key),
   ).filter((link): link is (typeof links)[number] => Boolean(link));
   const secondaryLinks = links.filter(
-    (link) => link.key === 'github',
+    (link) => link.key === 'github' || link.key === 'worlds',
   );
 
   return (
@@ -390,6 +391,7 @@ function App() {
           <a href="#host">{t.nav.host}</a>
           <a href="#links">{t.nav.links}</a>
           <a href="#videos">{t.nav.videos}</a>
+          <a href={content.urls.worlds} target="_blank" rel="noreferrer">World</a>
         </nav>
         <div class="nav-tools">
           <div class="language-switcher" aria-label={t.languageLabel}>

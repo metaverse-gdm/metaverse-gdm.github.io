@@ -1,10 +1,10 @@
 export const siteConfig = {
-  name: 'ゲーム開發集會',
+  name: 'ゲーム開発集会',
   englishName: 'Game Development Meetup',
   description:
     'VRChatで活動するゲーム開発者とクリエイターのための、ゆるやかな交流・制作コミュニティ。',
   assets: {
-    icon: '/site-icon.svg',
+    icon: '/brand-icon-180.png',
     host: '/characters/uyu-host.png',
     heroImage: '/screenshots/meetup-2026-01-18.webp',
     photos: [
@@ -28,11 +28,12 @@ export const siteConfig = {
       'ゲーム開発に興味がある人なら誰でも参加できます。内容は固定せず、ゲーム開発に関する交流の場として自由に利用できます。',
   },
   urls: {
-    contentJson: 'https://gdm.tik-choco.com/website/content.json',
+    contentJson: '/content.json',
     discord: 'https://discord.gg/Mes3nP3mZt',
     vrchatGroup: 'https://vrc.group/GAME.2515',
-    website: 'https://metaverse-gdm.github.io/ja/',
+    website: 'https://gdm.tik-choco.com/',
     github: 'https://github.com/metaverse-gdm',
+    worlds: 'https://gdm.tik-choco.com/worlds',
     gallery: '#gallery',
   },
   videos: [
@@ -78,10 +79,17 @@ export const communityLinks = [
     url: siteConfig.urls.github,
   },
   {
+    key: 'worlds',
+    icon: 'website',
+    title: 'GDM World',
+    description: 'みんなのゲームやツール、創作アイデアが集まる場所。',
+    url: siteConfig.urls.worlds,
+  },
+  {
     key: 'website',
     icon: 'website',
     title: 'Web Site',
-    description: '元サイト・イベント情報はこちら！',
+    description: '公式サイト・イベント情報はこちら！',
     url: siteConfig.urls.website,
   },
 ] as const;

@@ -1,0 +1,15 @@
+# Copy to deploy/root/.htaccess and adjust the example site directory.
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+RewriteRule ^site(/|$) - [L]
+
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^(.*)$ site/$1 [L]
+</IfModule>

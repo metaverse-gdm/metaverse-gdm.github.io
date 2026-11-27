@@ -19,3 +19,11 @@ sketch
 
 # End of https://www.toptal.com/developers/gitignore/api/react
 dist/
+
+# deploy
+.env
+.env.*
+!.env.example
+*.cred
+.deploy-manifest.json
+deploy/root/

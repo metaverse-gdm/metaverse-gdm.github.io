@@ -9,7 +9,7 @@ export const translations = {
     shortLabel: 'JP',
     label: '日本語',
     languageLabel: '表示言語',
-    siteName: 'ゲーム開發集會',
+    siteName: 'ゲーム開発集会',
     eyebrow: 'Game Development Meetup',
     nav: {
       about: 'イベントについて',
@@ -17,7 +17,7 @@ export const translations = {
       videos: '動画',
       links: 'リンク',
     },
-    heroTitle: 'ゲーム開發集會へようこそ',
+    heroTitle: 'ゲーム開発集会へようこそ',
     heroSummary:
       'ゲーム開発に興味がある人のための、VRChat上のゆるやかな交流会です。',
     nextEvent: '次回開催',
@@ -47,7 +47,7 @@ export const translations = {
     photos: {
       eyebrow: 'Photos',
       title: '集会の様子',
-      alt: 'VRChat内で開催されたゲーム開發集會のスクリーンショット',
+      alt: 'VRChat内で開催されたゲーム開発集会のスクリーンショット',
       previous: '前の画像',
       next: '次の画像',
       expand: '画像を拡大表示',
@@ -56,7 +56,7 @@ export const translations = {
       eyebrow: 'Host',
       title: '案内役は、うゆ',
       lead:
-        'うゆちゃんは、ゲーム開發集會の案内役。Discordに届いた発表や作品紹介を読み取り、みんなへ知らせてくれます。',
+        'うゆちゃんは、ゲーム開発集会の案内役。Discordに届いた発表や作品紹介を読み取り、みんなへ知らせてくれます。',
       automationTitle: 'うゆの魔法でめぐります',
       automation:
         'Discordに届いた投稿をうゆが受け取り、告知や発表情報として集会へ届けます。',
@@ -71,7 +71,7 @@ export const translations = {
       title: 'LT・作品発表',
       description: 'これまでのライトニングトークや作品発表のアーカイブです。',
       open: 'YouTubeで見る',
-      iframeTitle: 'ゲーム開發集會のLT・作品発表動画',
+      iframeTitle: 'ゲーム開発集会のLT・作品発表動画',
       items: ['LT・作品発表 #1', 'LT・作品発表 #2', 'LT・作品発表 #3', 'LT・作品発表 #4'],
     },
     eventPoints: {
@@ -102,9 +102,13 @@ export const translations = {
         title: 'GitHub',
         description: 'プロジェクトやツールを公開中！',
       },
+      worlds: {
+        title: 'GDM World',
+        description: 'みんなのゲームやツール、創作アイデアが集まる場所。',
+      },
       website: {
         title: 'Web Site',
-        description: '元サイト・イベント情報はこちら！',
+        description: '公式サイト・イベント情報はこちら！',
       },
     },
     footerSuffix: 'In VRChat',
@@ -208,9 +212,13 @@ export const translations = {
         title: 'GitHub',
         description: 'Projects and tools are published here.',
       },
+      worlds: {
+        title: 'GDM World',
+        description: 'Explore games, tools, and creative ideas from the community.',
+      },
       website: {
         title: 'Web Site',
-        description: 'Original website and event information.',
+        description: 'Official website and event information.',
       },
     },
     footerSuffix: 'In VRChat',
@@ -314,9 +322,13 @@ export const translations = {
         title: 'GitHub',
         description: '项目和工具在这里公开。',
       },
+      worlds: {
+        title: 'GDM World',
+        description: '汇集大家的游戏、工具和创意。',
+      },
       website: {
         title: 'Web Site',
-        description: '原网站和活动信息。',
+        description: '官方网站和活动信息。',
       },
     },
     footerSuffix: 'In VRChat',
